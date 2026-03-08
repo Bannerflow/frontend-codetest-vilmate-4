@@ -1,0 +1,34 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 16px 0;
+  @media (max-width: 600px) {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+.card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  p {
+    text-transform: capitalize;
+    text-align: center;
+    margin: 0;
+  }
+  @media (max-width: 600px) {
+    flex-direction: column;
+  }
+}
+.arrow {
+  font-size: 24px;
+  color: #555;
+  @media (max-width: 600px) {
+    transform: rotate(90deg);
+    margin-left: 0;
+    margin-bottom: 8px;
+  }
+}
